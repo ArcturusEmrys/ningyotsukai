@@ -18,8 +18,8 @@ generational-arena = "0.2.9"
 glow = "0.14.1"
 gl46 = "0.2.1"
 glam = "0.29.0"
-inox2d = { git = "https://github.com/ArcturusEmrys/inox2d", rev = "1f5d171145389d5a1c22c6c1430d954317b1cc9b" }
-inox2d-opengl = { git = "https://github.com/ArcturusEmrys/inox2d", rev = "1f5d171145389d5a1c22c6c1430d954317b1cc9b" }
+inox2d = { git = "https://github.com/ArcturusEmrys/inox2d", rev = "c777117e951bd7cae9c2eba1a9f7b2367fe6173f" }
+inox2d-opengl = { git = "https://github.com/ArcturusEmrys/inox2d", rev = "c777117e951bd7cae9c2eba1a9f7b2367fe6173f" }
 ningyo-look-and-feel = { path = "../ningyo-look-and-feel", optional=true }
 ningyo-extensions = { path = "../ningyo-extensions" }
 ningyo-binding = { path = "../ningyo-binding" }
