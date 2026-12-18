@@ -1054,6 +1054,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "glow"
+version = "0.18.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "263218b0ba2b0715c3370fb04674f5f8aa331594b521c94ff0a8e4a8472d1386"
+dependencies = [
+ "js-sys",
+ "slotmap",
+ "wasm-bindgen",
+ "web-sys",
+]
+
+[[package]]
 name = "glutin_wgl_sys"
 version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1303,14 +1315,12 @@ dependencies = [
 [[package]]
 name = "inox2d"
 version = "0.3.0"
-source = "git+https://github.com/ArcturusEmrys/inox2d?rev=1f5d171145389d5a1c22c6c1430d954317b1cc9b#1f5d171145389d5a1c22c6c1430d954317b1cc9b"
+source = "git+https://github.com/ArcturusEmrys/inox2d?rev=c777117e951bd7cae9c2eba1a9f7b2367fe6173f#c777117e951bd7cae9c2eba1a9f7b2367fe6173f"
 dependencies = [
  "glam",
  "image",
  "indextree",
  "json",
- "parking_lot",
- "rayon",
  "simple-tga-reader",
  "thiserror 1.0.69",
  "tracing",
@@ -1319,7 +1329,7 @@ dependencies = [
 [[package]]
 name = "inox2d-opengl"
 version = "0.3.0"
-source = "git+https://github.com/ArcturusEmrys/inox2d?rev=1f5d171145389d5a1c22c6c1430d954317b1cc9b#1f5d171145389d5a1c22c6c1430d954317b1cc9b"
+source = "git+https://github.com/ArcturusEmrys/inox2d?rev=c777117e951bd7cae9c2eba1a9f7b2367fe6173f#c777117e951bd7cae9c2eba1a9f7b2367fe6173f"
 dependencies = [
  "glam",
  "glow 0.14.2",
@@ -1737,7 +1747,7 @@ dependencies = [
  "gio",
  "gl46",
  "glib",
- "glow 0.14.2",
+ "glow 0.18.0",
  "gtk4",
  "json",
  "thiserror 2.0.21",
@@ -1838,7 +1848,7 @@ dependencies = [
  "glam",
  "glib",
  "glib-build-tools",
- "glow 0.14.2",
+ "glow 0.18.0",
  "graphene-rs",
  "gsk4",
  "gtk4",
