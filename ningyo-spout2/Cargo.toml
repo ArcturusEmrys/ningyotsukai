@@ -7,12 +7,12 @@ edition = "2024"
 license = "GPL-3.0-or-later"
 
 [dependencies]
-windows-strings = "0.5.1"
-windows-result = "0.4.1"
+windows-strings = "0.101.0"
+windows-result = "0.101.0"
 ntapi = "0.4.3"
 thiserror="2.0.18"
 bytemuck="1.25.0"
 
 [dependencies.windows]
-version = "0.62.2"
+version = "0.101.0"
 features = ["Win32_Foundation", "Win32_System_Memory", "Win32_System_Registry", "Win32_Graphics_Direct3D9"]
